@@ -36,9 +36,7 @@ Ambos datasets se han utilizado respetando sus condiciones de acceso y licencia.
 
 ## 3. Estructura del repositorio
 
-El repositorio se organiza en torno a una carpeta principal `notebooks/`, que contiene los ocho cuadernos del pipeline analítico, junto con el archivo de dependencias y el presente documento.
-
-**notebooks/** (cuadernos del pipeline analítico)
+El repositorio contiene los ocho cuadernos del pipeline analítico en la raíz, junto con el archivo de dependencias, la licencia y el presente documento. Los datos y archivos intermedios se esperan en `data/kaggle/` y `data/nhanes/` (ver `data/README.md`), y no se incluyen en el repositorio.
 
 Bloque Kaggle:
 - `Kaggle_EDA.ipynb`: análisis exploratorio del dataset Kaggle.
@@ -56,7 +54,7 @@ Bloque NHANES:
 - `requirements.txt`: dependencias exactas del entorno de ejecución.
 - `README.md`: documentación del repositorio.
 
-Cada bloque (Kaggle y NHANES) está dividido en cuatro cuadernos numerados de forma implícita por su rol en el pipeline. La ejecución debe seguir el orden EDA, Prep, train_val, XAI.I.
+Cada bloque (Kaggle y NHANES) está dividido en cuatro cuadernos numerados de forma implícita por su rol en el pipeline. La ejecución debe seguir el orden EDA, Prep, train_val, XAI.
 
 ---
 
@@ -133,6 +131,12 @@ Todos los experimentos pueden reproducirse ejecutando los notebooks en el orden 
 
 ---
 
-## 9. Licencia
+## 9. Resultados principales
 
-El código de este repositorio se distribuye con fines exclusivamente académicos en el marco del TFM. Los datasets pertenecen a sus respectivos autores y plataformas, y se utilizan conforme a las licencias originales de cada fuente.
+- Consenso explicativo basal (XAIci): 0,660 en Kaggle y 0,707 en NHANES.
+- Bajo ablación de las variables dominantes, el desacoplamiento entre consenso explicativo y validez predictiva aparece solo en Kaggle, lo que muestra que XAIci no es una propiedad intrínseca de las métricas, sino una cantidad condicional dependiente del dataset y de la composición del ensemble.
+- Memoria completa del TFM (calificada con 9,6/10 y Matrícula de Honor): disponible en la sección Destacados de mi perfil de LinkedIn (https://www.linkedin.com/in/alvaro-rodriguez-gonzalez/).
+
+## 10. Licencia
+
+Este trabajo se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 3.0 España (CC BY-NC-ND 3.0 ES), la misma que la memoria del TFM; ver el archivo `LICENSE`. Los datasets pertenecen a sus respectivos autores y plataformas, y se utilizan conforme a las licencias originales de cada fuente.
