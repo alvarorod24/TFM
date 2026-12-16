@@ -1,6 +1,8 @@
 # Trabajo Fin de Máster
 ## Evaluación de la interpretabilidad de modelos de Machine Learning en la predicción de ictus mediante métricas de consenso intermodelo (XAIqi y XAIci)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25297642.svg)](https://doi.org/10.5281/zenodo.25297642)
+
 **Autor:** Álvaro Rodríguez González      
 **Programa:** Máster Universitario en Bioinformática y Bioestadística (UOC)  
 **Curso académico:** 2025 - 2026
