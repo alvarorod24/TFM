@@ -25,7 +25,7 @@ Los datos empleados son públicos y no se incluyen en este repositorio por motiv
   Fuente: https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
 
 - **NHANES (National Health and Nutrition Examination Survey)**  
-  Subconjunto curado del programa NHANES (CDC, EE. UU.), ciclos 2017 - 2020.  
+  Subconjunto curado del programa NHANES (CDC, EE. UU.), ciclo L 2021–2023.  
   Variables: 54 (clínicas, demográficas, analíticas y de estilo de vida).  
   Tamaño: 7.785 observaciones, prevalencia de ictus del 4,71%.  
   Fuente: https://wwwn.cdc.gov/nchs/nhanes/
@@ -133,8 +133,8 @@ Todos los experimentos pueden reproducirse ejecutando los notebooks en el orden 
 
 ## 9. Resultados principales
 
-- Consenso explicativo basal (XAIci): 0,660 en Kaggle y 0,707 en NHANES.
-- Bajo ablación de las variables dominantes, el desacoplamiento entre consenso explicativo y validez predictiva aparece solo en Kaggle, lo que muestra que XAIci no es una propiedad intrínseca de las métricas, sino una cantidad condicional dependiente del dataset y de la composición del ensemble.
+- Consenso explicativo basal (XAIci): 0,698 en Kaggle y 0,693 en NHANES.
+- Bajo ablación de las variables dominantes, el desacoplamiento entre consenso explicativo y validez predictiva aparece en ambos datasets (más marcado en Kaggle): al eliminar las tres variables principales, XAIci aumenta (Kaggle 0,693 → 0,866; NHANES 0,693 → 0,779) mientras el AUROC medio desciende (Kaggle 0,801 → 0,709; NHANES 0,795 → 0,781), lo que muestra que XAIci no es una propiedad intrínseca de las métricas, sino una cantidad condicional dependiente del dataset y de la composición del ensemble.
 - Memoria completa del TFM (calificada con 9,6/10 y Matrícula de Honor): disponible en la sección Destacados de mi perfil de LinkedIn (https://www.linkedin.com/in/alvaro-rodriguez-gonzalez/).
 
 ## 10. Licencia
